@@ -1,0 +1,15 @@
+@GeometrinaApiWeb_HostAddress = https://localhost:7208
+
+GET {{GeometrinaApiWeb_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+
+POST {{GeometrinaApiWeb_HostAddress}}/api/Circulo/AreaCirculoDiametro
+Content-Type: application/json
+
+{
+  "dato": 8
+}
+

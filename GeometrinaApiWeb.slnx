@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../Geometrina_v1/Geometrina_v1.csproj" Id="9577495c-2356-4644-9add-f54a2d7f368c" />
+  <Project Path="GeometrinaApiWeb.csproj" />
+</Solution>
